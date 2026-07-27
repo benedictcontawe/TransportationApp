@@ -1,31 +1,43 @@
+@font-face {
+  font-family: "Northstar Sans";
+  src: local("Segoe UI Variable"), local("Segoe UI");
+  font-display: swap;
+}
+
 :root {
-  font-family: Inter, 'Segoe UI', Roboto, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-  color: #e6edf7;
-  background-color: #07111f;
+  font-family: "Northstar Sans", Arial, sans-serif;
+  color: #17201c;
+  background: #e9ede8;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --ink: #17201c;
+  --muted: #67716b;
+  --surface: #fbfcfa;
+  --canvas: #e9ede8;
+  --line: #d3dad4;
+  --accent: #087957;
+  --accent-dark: #045c42;
+  --accent-soft: #dff1e9;
+  --danger: #b33832;
+  --warning: #ad5a13;
+  --radius: 10px;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background: #07111f;
+  background: var(--canvas);
 }
 
-button,
-a {
-  font: inherit;
+button, input, select, textarea { font: inherit; }
+button { color: inherit; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid rgba(8, 122, 85, .25);
+  outline-offset: 2px;
 }
 
-#app {
-  min-height: 100vh;
-}
+#app { min-height: 100vh; }
