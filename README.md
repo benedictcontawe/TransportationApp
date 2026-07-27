@@ -163,18 +163,6 @@ Manual examination flow:
 12. Show that Team Access and admin shipment actions are hidden.
 13. Attempt a protected mutation in GraphiQL, if requested, to demonstrate that the backend also rejects it.
 
-## Suggested examiner presentation
-
-Keep the walkthrough focused and complete it in about eight minutes:
-
-1. **Architecture, 45 seconds:** React client, Node.js GraphQL Yoga API, persistent indexed SQLite repository, JWT and bcrypt.
-2. **Navigation, 45 seconds:** hamburger navigation, horizontal navigation, one-level submenus, and functional operational pages.
-3. **Shipment views, 2 minutes:** exact ten-column grid, essential-field tiles, action menu, complete detail view, and back navigation.
-4. **GraphQL, 90 seconds:** filtering, sorting, pagination, single-record query, and add/update mutations.
-5. **Role security, 2 minutes:** create an employee in Team Access, log in as that employee, and compare the permitted controls.
-6. **Quality, 45 seconds:** responsive layout, loading/error/empty states, database indexes, capped page sizes, tests, and production build.
-7. **Handoff, 15 seconds:** provide the public application URL and GitHub URL.
-
 ## Performance and security considerations
 
 - Database indexes cover status, priority, tracking date, and flagged filters.
